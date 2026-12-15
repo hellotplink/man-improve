@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+<title>男性健康循证科普知识库</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B3B3A"/><stop offset="1" stop-color="#134E4A"/></linearGradient></defs>
+<rect width="1280" height="640" fill="url(#bg)"/>
+<circle cx="1120" cy="110" r="220" fill="#14B8A6" opacity="0.10"/><circle cx="1210" cy="560" r="160" fill="#5EEAD4" opacity="0.08"/>
+<path d="M80,140 L300,140 L330,95 L370,185 L410,120 L430,140 L640,140" fill="none" stroke="#5EEAD4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+<text x="80" y="290" font-size="72" font-weight="800" fill="#F0FDFA">男性健康循证科普知识库</text>
+<text x="82" y="350" font-size="30" fill="#99F6E4">科学 · 客观 · 温和 · 去羞耻 · 非商业化</text>
+<text x="82" y="398" font-size="22" fill="#CCFBF1" opacity="0.85">Evidence-based, stigma-free men's health education</text>
+<rect x="80" y="470" width="238" height="46" rx="23" fill="#F0FDFA" opacity="0.12" stroke="#5EEAD4" stroke-opacity="0.5"/>
+<text x="100" y="500" font-size="18" font-weight="700" fill="#5EEAD4">01</text><text x="132" y="500" font-size="20" fill="#F0FDFA">科学就医与防坑</text>
+<rect x="332" y="470" width="216" height="46" rx="23" fill="#F0FDFA" opacity="0.12" stroke="#5EEAD4" stroke-opacity="0.5"/>
+<text x="352" y="500" font-size="18" font-weight="700" fill="#5EEAD4">02</text><text x="384" y="500" font-size="20" fill="#F0FDFA">核心医学科普</text>
+<rect x="562" y="470" width="216" height="46" rx="23" fill="#F0FDFA" opacity="0.12" stroke="#5EEAD4" stroke-opacity="0.5"/>
+<text x="582" y="500" font-size="18" font-weight="700" fill="#5EEAD4">03</text><text x="614" y="500" font-size="20" fill="#F0FDFA">药物安全百科</text>
+<rect x="792" y="470" width="238" height="46" rx="23" fill="#F0FDFA" opacity="0.12" stroke="#5EEAD4" stroke-opacity="0.5"/>
+<text x="812" y="500" font-size="18" font-weight="700" fill="#5EEAD4">04</text><text x="844" y="500" font-size="20" fill="#F0FDFA">运动与生活方式</text>
+<rect x="80" y="534" width="238" height="46" rx="23" fill="#F0FDFA" opacity="0.12" stroke="#5EEAD4" stroke-opacity="0.5"/>
+<text x="100" y="564" font-size="18" font-weight="700" fill="#5EEAD4">05</text><text x="132" y="564" font-size="20" fill="#F0FDFA">心理与亲密关系</text>
+<rect x="332" y="534" width="238" height="46" rx="23" fill="#F0FDFA" opacity="0.12" stroke="#5EEAD4" stroke-opacity="0.5"/>
+<text x="352" y="564" font-size="18" font-weight="700" fill="#5EEAD4">06</text><text x="384" y="564" font-size="20" fill="#F0FDFA">自评与分龄体检</text>
+<rect x="584" y="534" width="238" height="46" rx="23" fill="#F0FDFA" opacity="0.12" stroke="#5EEAD4" stroke-opacity="0.5"/>
+<text x="604" y="564" font-size="18" font-weight="700" fill="#5EEAD4">07</text><text x="636" y="564" font-size="20" fill="#F0FDFA">指南与参考文献</text>
+</svg>

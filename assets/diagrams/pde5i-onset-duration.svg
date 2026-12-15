@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+<title>主流 PDE5 抑制剂起效与持续时间对比</title>
+<rect x="1" y="1" width="958" height="598" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="40" y="52" font-size="26" font-weight="700" fill="#1F2937">主流 PDE5 抑制剂：起效与作用时间对比</text>
+<text x="40" y="82" font-size="16" fill="#6B7280">均需要性刺激才会起效；浅色段 = 常见起效窗口，深色段 = 有效作用时间（依说明书与药代数据，个体差异较大）</text>
+<line x1="230.0" y1="118" x2="230.0" y2="438" stroke="#E5E7EB" stroke-width="1"/>
+<text x="230.0" y="460" font-size="13" fill="#6B7280" text-anchor="middle">0h</text>
+<line x1="276.7" y1="118" x2="276.7" y2="438" stroke="#E5E7EB" stroke-width="1"/>
+<text x="276.7" y="460" font-size="13" fill="#6B7280" text-anchor="middle">1h</text>
+<line x1="323.3" y1="118" x2="323.3" y2="438" stroke="#E5E7EB" stroke-width="1"/>
+<text x="323.3" y="460" font-size="13" fill="#6B7280" text-anchor="middle">2h</text>
+<line x1="416.7" y1="118" x2="416.7" y2="438" stroke="#E5E7EB" stroke-width="1"/>
+<text x="416.7" y="460" font-size="13" fill="#6B7280" text-anchor="middle">4h</text>
+<line x1="510.0" y1="118" x2="510.0" y2="438" stroke="#E5E7EB" stroke-width="1"/>
+<text x="510.0" y="460" font-size="13" fill="#6B7280" text-anchor="middle">6h</text>
+<line x1="603.3" y1="118" x2="603.3" y2="438" stroke="#E5E7EB" stroke-width="1"/>
+<text x="603.3" y="460" font-size="13" fill="#6B7280" text-anchor="middle">8h</text>
+<line x1="790.0" y1="118" x2="790.0" y2="438" stroke="#E5E7EB" stroke-width="1"/>
+<text x="790.0" y="460" font-size="13" fill="#6B7280" text-anchor="middle">12h</text>
+<line x1="865.0" y1="118" x2="865.0" y2="438" stroke="#E5E7EB" stroke-width="1"/>
+<text x="865.0" y="460" font-size="13" fill="#6B7280" text-anchor="middle">24h</text>
+<line x1="940.0" y1="118" x2="940.0" y2="438" stroke="#E5E7EB" stroke-width="1"/>
+<text x="940.0" y="460" font-size="13" fill="#6B7280" text-anchor="middle">36h</text>
+<text x="863.0" y="110" font-size="12" fill="#9CA3AF" text-anchor="middle">12h 后刻度压缩</text>
+<text x="40" y="148" font-size="17" font-weight="700" fill="#1F2937">西地那非</text>
+<text x="40" y="168" font-size="13" fill="#6B7280">Sildenafil · 万艾可</text>
+<rect x="230.0" y="132" width="210.0" height="26" rx="6" fill="#0F766E" opacity="0.85"/>
+<rect x="230.0" y="132" width="46.7" height="26" rx="6" fill="#FFFFFF" opacity="0.55"/>
+<rect x="253.3" y="132" width="2.5" height="26" fill="#FFFFFF"/>
+<text x="450.0" y="150" font-size="13" fill="#374151" text-anchor="start" font-weight="600">30–60 min 起效 · 约 4–5h</text>
+<text x="40" y="212" font-size="17" font-weight="700" fill="#1F2937">伐地那非</text>
+<text x="40" y="232" font-size="13" fill="#6B7280">Vardenafil · 艾力达</text>
+<rect x="230.0" y="196" width="210.0" height="26" rx="6" fill="#0F766E" opacity="0.85"/>
+<rect x="230.0" y="196" width="46.7" height="26" rx="6" fill="#FFFFFF" opacity="0.55"/>
+<rect x="249.6" y="196" width="2.5" height="26" fill="#FFFFFF"/>
+<text x="450.0" y="214" font-size="13" fill="#374151" text-anchor="start" font-weight="600">25–60 min 起效 · 约 4–5h</text>
+<text x="40" y="276" font-size="17" font-weight="700" fill="#1F2937">阿伐那非</text>
+<text x="40" y="296" font-size="13" fill="#6B7280">Avanafil · Stendra</text>
+<rect x="230.0" y="260" width="280.0" height="26" rx="6" fill="#0F766E" opacity="0.85"/>
+<rect x="230.0" y="260" width="23.3" height="26" rx="6" fill="#FFFFFF" opacity="0.55"/>
+<rect x="241.7" y="260" width="2.5" height="26" fill="#FFFFFF"/>
+<text x="520.0" y="278" font-size="13" fill="#374151" text-anchor="start" font-weight="600">15–30 min 起效 · 约 6h</text>
+<text x="40" y="340" font-size="17" font-weight="700" fill="#1F2937">乌地那非</text>
+<text x="40" y="360" font-size="13" fill="#6B7280">Udenafil · Zudena</text>
+<rect x="230.0" y="324" width="560.0" height="26" rx="6" fill="#2563EB" opacity="0.85"/>
+<rect x="230.0" y="324" width="46.7" height="26" rx="6" fill="#FFFFFF" opacity="0.55"/>
+<rect x="253.3" y="324" width="2.5" height="26" fill="#FFFFFF"/>
+<text x="780.0" y="342" font-size="13" fill="#FFFFFF" text-anchor="end" font-weight="600">30–60 min 起效 · 约 12h</text>
+<text x="40" y="404" font-size="17" font-weight="700" fill="#1F2937">他达拉非</text>
+<text x="40" y="424" font-size="13" fill="#6B7280">Tadalafil · 希爱力</text>
+<rect x="230.0" y="388" width="710.0" height="26" rx="6" fill="#2563EB" opacity="0.85"/>
+<rect x="230.0" y="388" width="93.3" height="26" rx="6" fill="#FFFFFF" opacity="0.55"/>
+<rect x="253.3" y="388" width="2.5" height="26" fill="#FFFFFF"/>
+<text x="930.0" y="406" font-size="13" fill="#FFFFFF" text-anchor="end" font-weight="600">30 min–2h 起效 · 可达 36h</text>
+<circle cx="48" cy="488" r="4.5" fill="#0F766E"/><text x="60" y="493" font-size="15" fill="#374151">高脂餐会让西地那非、伐地那非、阿伐那非起效推迟约 1 小时；他达拉非基本不受饮食影响</text>
+<circle cx="48" cy="516" r="4.5" fill="#2563EB"/><text x="60" y="521" font-size="15" fill="#374151">"作用时间长"≠"持续勃起"，只是窗口期内更容易在刺激下勃起；任何一种 24 小时内只服 1 次</text>
+<circle cx="48" cy="544" r="4.5" fill="#D97706"/><text x="60" y="549" font-size="15" fill="#374151">正在使用硝酸酯类（如硝酸甘油）、Poppers 吸入剂或利奥西呱者不可合用；异常持续超过 4 小时请及时就医</text>
+</svg>

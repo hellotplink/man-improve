@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+  <title>动-停法唤醒度曲线示意</title>
+  <rect x="1" y="1" width="958" height="518" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+
+  <text x="40" y="52" font-size="26" font-weight="700" fill="#1F2937">动-停法：学会在"临界点之前"停下来</text>
+  <text x="40" y="82" font-size="16" fill="#6B7280">唤醒度用 0–10 分自评；目标是反复练习在 7 分左右暂停，而不是硬撑到 9 分</text>
+
+  <!-- zones: y = 400 - score*26 (score 0..10 => 400..140) -->
+  <rect x="110" y="140" width="640" height="52" fill="#F3F4F6"/>        <!-- 8-10 -->
+  <rect x="110" y="192" width="640" height="78" fill="#FEF3C7" opacity="0.7"/> <!-- 5-8 -->
+  <rect x="110" y="270" width="640" height="130" fill="#ECFDF5" opacity="0.8"/> <!-- 0-5 -->
+
+  <g font-size="13" fill="#6B7280" text-anchor="end">
+    <text x="100" y="144">10</text><text x="100" y="196">8</text><text x="100" y="248">6</text>
+    <text x="100" y="300">4</text><text x="100" y="352">2</text><text x="100" y="404">0</text>
+  </g>
+  <text x="36" y="275" font-size="14" fill="#6B7280" transform="rotate(-90 36 275)" text-anchor="middle">唤醒度（自评 0–10）</text>
+
+  <g font-size="14" font-weight="600">
+    <rect x="770" y="146" width="12" height="12" rx="3" fill="#E5E7EB"/><text x="790" y="157" fill="#4B5563">8–10 临界区</text>
+    <text x="790" y="176" font-size="13" font-weight="400" fill="#6B7280">很难再收住</text>
+    <rect x="770" y="206" width="12" height="12" rx="3" fill="#FDE68A"/><text x="790" y="217" fill="#B45309">5–8 练习区</text>
+    <text x="790" y="236" font-size="13" font-weight="400" fill="#6B7280">在 7 分左右暂停</text>
+    <rect x="770" y="330" width="12" height="12" rx="3" fill="#A7F3D0"/><text x="790" y="341" fill="#047857">0–5 舒适区</text>
+    <text x="790" y="360" font-size="13" font-weight="400" fill="#6B7280">放松、可继续</text>
+  </g>
+  <!-- target line at 7 -->
+  <line x1="110" y1="218" x2="750" y2="218" stroke="#D97706" stroke-width="2" stroke-dasharray="7 6"/>
+  <text x="116" y="212" font-size="13" fill="#B45309">7 分 · 暂停点</text>
+
+  <line x1="110" y1="400" x2="750" y2="400" stroke="#9CA3AF" stroke-width="1.5"/>
+  <text x="750" y="424" font-size="13" fill="#6B7280" text-anchor="end">时间 →</text>
+
+  <!-- curve: 3 stop cycles then finish -->
+  <path d="M118.2,374
+           C159.2,370 183.8,240 224.8,218
+           C241.2,212 253.5,230 265.8,260 C278.1,290 290.4,296 306.8,296
+           C347.8,296 364.2,230 397.0,218
+           C413.4,212 425.7,232 438.0,262 C450.3,290 462.6,296 479.0,296
+           C520.0,296 536.4,230 569.2,218
+           C585.6,212 597.9,232 610.2,262 C622.5,290 634.8,296 651.2,296
+           C684.0,296 708.6,200 733.2,150"
+        fill="none" stroke="#0F766E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- stop markers -->
+  <g fill="#FFFFFF" stroke="#D97706" stroke-width="3">
+    <circle cx="224.8" cy="218" r="8"/><circle cx="397.0" cy="218" r="8"/><circle cx="569.2" cy="218" r="8"/>
+  </g>
+  <g font-size="14" fill="#B45309" text-anchor="middle" font-weight="700">
+    <text x="224.8" y="122">第 1 次暂停</text><text x="397.0" y="122">第 2 次暂停</text><text x="569.2" y="122">第 3 次暂停</text>
+  </g>
+  <g font-size="13" fill="#047857" text-anchor="middle">
+    <text x="286.3" y="320">停止刺激 30–60 秒</text>
+    <text x="286.3" y="337">降到 3–4 分再继续</text>
+    <text x="458.5" y="320">停止刺激 30–60 秒</text>
+    <text x="630.7" y="320">停止刺激 30–60 秒</text>
+  </g>
+  <text x="729.9" y="136" font-size="13" fill="#0F766E" text-anchor="end" font-weight="600">第 4 轮可自然完成</text>
+
+  <!-- tips -->
+  <g font-size="15" fill="#374151">
+    <circle cx="48" cy="458" r="4.5" fill="#0F766E"/>
+    <text x="60" y="463">先独自练习，熟练后再与伴侣配合；每周 2–3 次，一般需要坚持 6–12 周才能看到稳定变化</text>
+    <circle cx="48" cy="488" r="4.5" fill="#D97706"/>
+    <text x="60" y="493">挤压法做法相同，只是在暂停时轻捏冠状沟下方数秒；暂停时配合 4-6 呼吸与盆底放松效果更好</text>
+  </g>
+</svg>

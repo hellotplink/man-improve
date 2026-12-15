@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+<title>12 周循证改善路线图</title>
+<rect x="1" y="1" width="958" height="468" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="40" y="52" font-size="26" font-weight="700" fill="#1F2937">12 周循证改善路线图</text>
+<text x="40" y="82" font-size="16" fill="#6B7280">第 0 周先做一次自评量表留作基线；每个阶段 4 周，循序渐进，不追求一步到位</text>
+<line x1="60" y1="112" x2="60" y2="140" stroke="#E5E7EB"/>
+<line x1="130" y1="112" x2="130" y2="140" stroke="#E5E7EB"/>
+<text x="95" y="132" font-size="13" fill="#6B7280" text-anchor="middle">W1</text>
+<line x1="200" y1="112" x2="200" y2="140" stroke="#E5E7EB"/>
+<text x="165" y="132" font-size="13" fill="#6B7280" text-anchor="middle">W2</text>
+<line x1="270" y1="112" x2="270" y2="140" stroke="#E5E7EB"/>
+<text x="235" y="132" font-size="13" fill="#6B7280" text-anchor="middle">W3</text>
+<line x1="340" y1="112" x2="340" y2="140" stroke="#E5E7EB"/>
+<text x="305" y="132" font-size="13" fill="#6B7280" text-anchor="middle">W4</text>
+<line x1="410" y1="112" x2="410" y2="140" stroke="#E5E7EB"/>
+<text x="375" y="132" font-size="13" fill="#6B7280" text-anchor="middle">W5</text>
+<line x1="480" y1="112" x2="480" y2="140" stroke="#E5E7EB"/>
+<text x="445" y="132" font-size="13" fill="#6B7280" text-anchor="middle">W6</text>
+<line x1="550" y1="112" x2="550" y2="140" stroke="#E5E7EB"/>
+<text x="515" y="132" font-size="13" fill="#6B7280" text-anchor="middle">W7</text>
+<line x1="620" y1="112" x2="620" y2="140" stroke="#E5E7EB"/>
+<text x="585" y="132" font-size="13" fill="#6B7280" text-anchor="middle">W8</text>
+<line x1="690" y1="112" x2="690" y2="140" stroke="#E5E7EB"/>
+<text x="655" y="132" font-size="13" fill="#6B7280" text-anchor="middle">W9</text>
+<line x1="760" y1="112" x2="760" y2="140" stroke="#E5E7EB"/>
+<text x="725" y="132" font-size="13" fill="#6B7280" text-anchor="middle">W10</text>
+<line x1="830" y1="112" x2="830" y2="140" stroke="#E5E7EB"/>
+<text x="795" y="132" font-size="13" fill="#6B7280" text-anchor="middle">W11</text>
+<line x1="900" y1="112" x2="900" y2="140" stroke="#E5E7EB"/>
+<text x="865" y="132" font-size="13" fill="#6B7280" text-anchor="middle">W12</text>
+<rect x="63" y="146" width="274" height="40" rx="10" fill="#0F766E"/>
+<text x="200" y="172" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">第 1 阶段 · 打基础</text>
+<rect x="63" y="198" width="274" height="200" rx="12" fill="#0F766E" opacity="0.07"/>
+<circle cx="81" cy="230" r="4.5" fill="#0F766E"/><text x="93" y="235" font-size="14.5" fill="#374151">每周 3 次快走/慢跑 25–30 分钟</text>
+<circle cx="81" cy="274" r="4.5" fill="#0F766E"/><text x="93" y="279" font-size="14.5" fill="#374151">每周 2 次徒手深蹲 + 臀桥</text>
+<circle cx="81" cy="318" r="4.5" fill="#0F766E"/><text x="93" y="323" font-size="14.5" fill="#374151">学会找到盆底肌 + 反向放松</text>
+<circle cx="81" cy="362" r="4.5" fill="#0F766E"/><text x="93" y="367" font-size="14.5" fill="#374151">固定起床时间，减少含糖饮料</text>
+<rect x="343" y="146" width="274" height="40" rx="10" fill="#2563EB"/>
+<text x="480" y="172" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">第 2 阶段 · 加强度</text>
+<rect x="343" y="198" width="274" height="200" rx="12" fill="#2563EB" opacity="0.07"/>
+<circle cx="361" cy="230" r="4.5" fill="#2563EB"/><text x="373" y="235" font-size="14.5" fill="#374151">有氧逐步累积到 150 分钟/周</text>
+<circle cx="361" cy="274" r="4.5" fill="#2563EB"/><text x="373" y="279" font-size="14.5" fill="#374151">进阶下肢与核心力量训练</text>
+<circle cx="361" cy="318" r="4.5" fill="#2563EB"/><text x="373" y="323" font-size="14.5" fill="#374151">动-停法独自练习 每周 2–3 次</text>
+<circle cx="361" cy="362" r="4.5" fill="#2563EB"/><text x="373" y="367" font-size="14.5" fill="#374151">凯格尔快慢收缩交替</text>
+<rect x="623" y="146" width="274" height="40" rx="10" fill="#7C3AED"/>
+<text x="760" y="172" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">第 3 阶段 · 巩固与评估</text>
+<rect x="623" y="198" width="274" height="200" rx="12" fill="#7C3AED" opacity="0.07"/>
+<circle cx="641" cy="230" r="4.5" fill="#7C3AED"/><text x="653" y="235" font-size="14.5" fill="#374151">保持运动，久坐每小时起身</text>
+<circle cx="641" cy="274" r="4.5" fill="#7C3AED"/><text x="653" y="279" font-size="14.5" fill="#374151">与伴侣配合练习、沟通</text>
+<circle cx="641" cy="318" r="4.5" fill="#7C3AED"/><text x="653" y="323" font-size="14.5" fill="#374151">第 12 周复测腰围、血压与量表</text>
+<circle cx="641" cy="362" r="4.5" fill="#7C3AED"/><text x="653" y="367" font-size="14.5" fill="#374151">无改善或加重 → 正规医院就诊</text>
+<text x="40" y="440" font-size="14" fill="#6B7280">提示：本路线图是生活方式改善的通用框架；若伴随胸痛、血糖或血压明显异常、情绪持续低落，请先就医评估。</text>
+</svg>

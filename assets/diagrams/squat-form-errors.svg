@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+<title>徒手深蹲：标准动作与常见错误</title>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#D97706"/></marker></defs>
+<rect x="1" y="1" width="958" height="718" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="40" y="52" font-size="26" font-weight="700" fill="#1F2937">徒手深蹲：标准动作与常见错误</text>
+<text x="40" y="82" font-size="16" fill="#6B7280">侧面看脊柱与重心，正面看膝盖方向；先求动作标准，再加次数和负重</text>
+<g transform="translate(40,104)">
+<rect width="280" height="290" rx="14" fill="#F0FDFA"/>
+<circle cx="26" cy="28" r="13" fill="#0F766E"/>
+<text x="26" y="33" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">✓</text>
+<text x="48" y="34" font-size="17" font-weight="700" fill="#0F766E">侧面 · 标准</text>
+<g transform="translate(0,20)"><line x1="30" y1="200" x2="250" y2="200" stroke="#CBD5E1" stroke-width="3"/>
+<path d="M138,197 L180,197" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150,190 L176,138 L106,128" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M106,128 L156,60" fill="none" stroke="#0F766E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M156,60 L202,78" fill="none" stroke="#334155" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="170" cy="38" r="14" fill="#334155"/>
+<line x1="154" y1="194" x2="154" y2="80" stroke="#0F766E" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="160" y="90" font-size="12" fill="#0F766E">重心在足中</text></g>
+<text x="18" y="252" font-size="13.5" fill="#374151">背部保持平直，臀部向后坐</text>
+<text x="18" y="272" font-size="13.5" fill="#374151">膝盖与脚尖同向，脚跟全程踩实</text>
+</g>
+<g transform="translate(340,104)">
+<rect width="280" height="290" rx="14" fill="#FFFBEB"/>
+<circle cx="26" cy="28" r="13" fill="#D97706"/>
+<text x="26" y="33" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">✕</text>
+<text x="48" y="34" font-size="17" font-weight="700" fill="#D97706">弯腰弓背 / 骨盆后卷</text>
+<g transform="translate(0,20)"><line x1="30" y1="200" x2="250" y2="200" stroke="#CBD5E1" stroke-width="3"/>
+<path d="M138,197 L180,197" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150,190 L176,140 L114,138" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M114,138 Q116,60 172,82" fill="none" stroke="#D97706" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M172,82 L218,100" fill="none" stroke="#334155" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="192" cy="72" r="14" fill="#334155"/>
+<circle cx="116" cy="142" r="12" fill="none" stroke="#D97706" stroke-width="3"/></g>
+<text x="18" y="252" font-size="13.5" fill="#374151">底部骨盆卷起、腰背变圆</text>
+<text x="18" y="272" font-size="13.5" fill="#374151">下蹲深度以背部能保持平直为限</text>
+</g>
+<g transform="translate(640,104)">
+<rect width="280" height="290" rx="14" fill="#FFFBEB"/>
+<circle cx="26" cy="28" r="13" fill="#D97706"/>
+<text x="26" y="33" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">✕</text>
+<text x="48" y="34" font-size="17" font-weight="700" fill="#D97706">脚跟离地、重心前冲</text>
+<g transform="translate(0,20)"><line x1="30" y1="200" x2="250" y2="200" stroke="#CBD5E1" stroke-width="3"/>
+<path d="M144,184 L180,197" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M152,178 L202,134 L130,130" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M130,130 L168,58" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M168,58 L214,76" fill="none" stroke="#334155" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="180" cy="36" r="14" fill="#334155"/>
+<circle cx="144" cy="186" r="11" fill="none" stroke="#D97706" stroke-width="3"/></g>
+<text x="18" y="252" font-size="13.5" fill="#374151">重心压在前脚掌，膝盖负担大</text>
+<text x="18" y="272" font-size="13.5" fill="#374151">可先蹲到箱子/椅子边练习</text>
+</g>
+<g transform="translate(40,412)">
+<rect width="280" height="290" rx="14" fill="#F0FDFA"/>
+<circle cx="26" cy="28" r="13" fill="#0F766E"/>
+<text x="26" y="33" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">✓</text>
+<text x="48" y="34" font-size="17" font-weight="700" fill="#0F766E">正面 · 标准</text>
+<g transform="translate(0,20)"><line x1="40" y1="200" x2="240" y2="200" stroke="#CBD5E1" stroke-width="3"/>
+<circle cx="140" cy="46" r="14" fill="#334155"/>
+<path d="M110,70 L170,70" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140,70 L140,118" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118,118 L162,118" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118,118 L100,158 L96,192" fill="none" stroke="#0F766E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100,197 L84,197" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M162,118 L180,158 L184,192" fill="none" stroke="#0F766E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180,197 L196,197" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110,70 L134,96 M170,70 L146,96" fill="none" stroke="#334155" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="100" y1="158" x2="92" y2="197" stroke="#0F766E" stroke-width="2" stroke-dasharray="4 4"/>
+<line x1="180" y1="158" x2="188" y2="197" stroke="#0F766E" stroke-width="2" stroke-dasharray="4 4"/></g>
+<text x="18" y="252" font-size="13.5" fill="#374151">双脚略宽于肩、脚尖微外展</text>
+<text x="18" y="272" font-size="13.5" fill="#374151">膝盖始终对准第 2–3 脚趾方向</text>
+</g>
+<g transform="translate(340,412)">
+<rect width="280" height="290" rx="14" fill="#FFFBEB"/>
+<circle cx="26" cy="28" r="13" fill="#D97706"/>
+<text x="26" y="33" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">✕</text>
+<text x="48" y="34" font-size="17" font-weight="700" fill="#D97706">膝盖内扣</text>
+<g transform="translate(0,20)"><line x1="40" y1="200" x2="240" y2="200" stroke="#CBD5E1" stroke-width="3"/>
+<circle cx="140" cy="46" r="14" fill="#334155"/>
+<path d="M110,70 L170,70" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140,70 L140,118" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118,118 L162,118" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118,118 L128,158 L96,192" fill="none" stroke="#D97706" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100,197 L84,197" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M162,118 L152,158 L184,192" fill="none" stroke="#D97706" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M180,197 L196,197" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M110,70 L134,96 M170,70 L146,96" fill="none" stroke="#334155" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M78,158 L116,158" stroke="#D97706" stroke-width="3" marker-end="url(#ar)"/><path d="M202,158 L164,158" stroke="#D97706" stroke-width="3" marker-end="url(#ar)"/></g>
+<text x="18" y="252" font-size="13.5" fill="#374151">起身时膝盖向内塌</text>
+<text x="18" y="272" font-size="13.5" fill="#374151">想象“用脚把地面向两侧撕开”</text>
+</g>
+<g transform="translate(640,412)">
+<rect width="280" height="290" rx="14" fill="#F8FAFC"/>
+<text x="20" y="36" font-size="17" font-weight="700" fill="#1F2937">入门节奏</text>
+<circle cx="26" cy="72" r="4.5" fill="#0F766E"/><text x="38" y="77" font-size="14.5" fill="#374151">2 秒下蹲 · 1 秒停顿 · 1 秒起身</text>
+<circle cx="26" cy="110" r="4.5" fill="#0F766E"/><text x="38" y="115" font-size="14.5" fill="#374151">每组 8–12 次，组间休息 60–90 秒</text>
+<circle cx="26" cy="148" r="4.5" fill="#0F766E"/><text x="38" y="153" font-size="14.5" fill="#374151">每周 2–3 次，隔天进行</text>
+<circle cx="26" cy="186" r="4.5" fill="#0F766E"/><text x="38" y="191" font-size="14.5" fill="#374151">起身时呼气，下蹲时吸气</text>
+<circle cx="26" cy="224" r="4.5" fill="#0F766E"/><text x="38" y="229" font-size="14.5" fill="#374151">不憋气；膝或腰疼痛时停下</text>
+</g>
+</svg>

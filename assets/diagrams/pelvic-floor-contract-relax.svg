@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="-apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+  <title>凯格尔收缩与反向凯格尔放松示意</title>
+  <defs>
+    <marker id="up" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="558" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+
+  <text x="40" y="52" font-size="26" font-weight="700" fill="#1F2937">盆底肌：收缩（凯格尔）与放松（反向凯格尔）</text>
+  <text x="40" y="82" font-size="16" fill="#6B7280">把躯干想象成一个"气罐"：顶部是膈肌，底部是盆底肌，两者随呼吸同向移动</text>
+
+  <!-- ===== Panel A: relax / inhale ===== -->
+  <g transform="translate(40,110)">
+    <rect width="420" height="330" rx="14" fill="#F0F9FF"/>
+    <text x="24" y="38" font-size="19" font-weight="700" fill="#1D4ED8">① 吸气 · 反向凯格尔（放松下沉）</text>
+    <!-- canister -->
+    <path d="M80,80 L80,250 M280,80 L280,250" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+    <!-- diaphragm (descended, flatter) -->
+    <path d="M80,105 Q180,80 280,105" fill="none" stroke="#64748B" stroke-width="6" stroke-linecap="round"/>
+    <text x="292" y="100" font-size="14" fill="#475569">膈肌下降</text>
+    <line x1="180" y1="60" x2="180" y2="86" stroke="#64748B" stroke-width="3" marker-end="url(#up)"/>
+    <!-- pelvic floor (descended) -->
+    <path d="M80,250 Q180,300 280,250" fill="none" stroke="#1D4ED8" stroke-width="8" stroke-linecap="round"/>
+    <line x1="180" y1="232" x2="180" y2="268" stroke="#1D4ED8" stroke-width="3" marker-end="url(#up)"/>
+    <text x="292" y="282" font-size="14" fill="#1D4ED8">盆底下沉、舒展</text>
+    <text x="180" y="180" font-size="15" fill="#334155" text-anchor="middle">腹腔</text>
+    <text x="24" y="312" font-size="14" fill="#334155">感觉：像排尿刚开始那一刻的"松开"</text>
+  </g>
+
+  <!-- ===== Panel B: contract / exhale ===== -->
+  <g transform="translate(500,110)">
+    <rect width="420" height="330" rx="14" fill="#F0FDFA"/>
+    <text x="24" y="38" font-size="19" font-weight="700" fill="#0F766E">② 呼气 · 凯格尔（向上收提）</text>
+    <path d="M80,80 L80,250 M280,80 L280,250" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+    <!-- diaphragm (raised dome) -->
+    <path d="M80,105 Q180,40 280,105" fill="none" stroke="#64748B" stroke-width="6" stroke-linecap="round"/>
+    <text x="292" y="100" font-size="14" fill="#475569">膈肌回升</text>
+    <line x1="180" y1="96" x2="180" y2="66" stroke="#64748B" stroke-width="3" marker-end="url(#up)"/>
+    <!-- pelvic floor (lifted) -->
+    <path d="M80,250 Q180,222 280,250" fill="none" stroke="#0F766E" stroke-width="8" stroke-linecap="round"/>
+    <line x1="180" y1="262" x2="180" y2="226" stroke="#0F766E" stroke-width="3" marker-end="url(#up)"/>
+    <text x="292" y="282" font-size="14" fill="#0F766E">盆底上提、收紧</text>
+    <text x="180" y="180" font-size="15" fill="#334155" text-anchor="middle">腹腔</text>
+    <text x="24" y="312" font-size="14" fill="#334155">感觉：像同时憋住排气 + 轻轻上提阴囊根部</text>
+  </g>
+
+  <!-- tips -->
+  <g font-size="15" fill="#374151">
+    <text x="40" y="478" font-weight="700" fill="#1F2937">练习要点</text>
+    <circle cx="48" cy="502" r="4.5" fill="#0F766E"/>
+    <text x="60" y="507">收缩 3–5 秒，放松时间不短于收缩时间；臀部、大腿内侧、腹部尽量不发力，全程不憋气</text>
+    <circle cx="48" cy="530" r="4.5" fill="#1D4ED8"/>
+    <text x="60" y="535">若常有会阴坠胀、排尿不畅或"越练越紧"，先以反向凯格尔放松为主，并咨询盆底康复医生</text>
+  </g>
+</svg>
